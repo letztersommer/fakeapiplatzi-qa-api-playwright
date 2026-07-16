@@ -30,7 +30,7 @@ const createResponse = await request.post('products', {
         title: uniqueTitle, 
         price: 899, 
         description: 'Created New Description Test Product', 
-        categoryId: 1, images: ['https://placehold.co/600x400'] },
+        categoryId: 112, images: ['https://placehold.co/600x400'] },
   });
 
   expect (createResponse.status()).toBe(201);

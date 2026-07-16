@@ -89,7 +89,7 @@ test('TC05: Create and get product by ID - should create product, save it`s ID a
     
      // Act — main act, what we actually checking
      const createResponse = await request.post('products', {
-    data: { title: uniqueTitle, price: 799, description: 'Created New Description', categoryId: 1, images: ['https://placehold.co/600x400'] },
+    data: { title: uniqueTitle, price: 799, description: 'Created New Description', categoryId: 112, images: ['https://placehold.co/600x400'] },
   });
 
    // Assert — checking that the Act has worked as expected
@@ -118,7 +118,7 @@ test('TC06: Create and get product by Slug - should create product, save it`s sl
     
      // Act — main act, what we actually checking
      const createResponse = await request.post('products', {
-    data: { title: uniqueTitle, price: 799, description: 'Created New Description', categoryId: 1, images: ['https://placehold.co/600x400'] },
+    data: { title: uniqueTitle, price: 799, description: 'Created New Description', categoryId: 112, images: ['https://placehold.co/600x400'] },
   });
 
    // Assert — checking that the Act has worked as expected

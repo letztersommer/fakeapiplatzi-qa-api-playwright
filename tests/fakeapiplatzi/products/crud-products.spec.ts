@@ -9,7 +9,7 @@ test('TC01: Create and get product by ID - should create product, save it`s ID a
     
      // Act — main act, what we actually checking
      const createResponse = await request.post('products', {
-    data: { title: uniqueTitle, price: 899, description: 'Created New Description Test Product', categoryId: 1, images: ['https://placehold.co/600x400'] },
+    data: { title: uniqueTitle, price: 899, description: 'Created New Description Test Product', categoryId: 112, images: ['https://placehold.co/600x400'] },
   });
 
    // Assert — checking that the Act has worked as expected
@@ -39,7 +39,7 @@ test('TC02: Create and update product - should create product, update and check 
     
      // Act — main act, what we actually checking
      const createResponse = await request.post('products', {
-    data: { title: uniqueTitle, price: 899, description: 'Created New Description Test Product', categoryId: 1, images: ['https://placehold.co/600x400'] },
+    data: { title: uniqueTitle, price: 899, description: 'Created New Description Test Product', categoryId: 112, images: ['https://placehold.co/600x400'] },
   });
 
    expect (createResponse.status()).toBe(201);
@@ -50,7 +50,7 @@ test('TC02: Create and update product - should create product, update and check 
    // Updating product
 
    const updateResponse = await request.put(`products/${productId}`, {
-    data: { title: uniqueTitle, price: 578, description: '<UPDATED> Description', categoryId: 1, images: ['https://placehold.co/600x400']},
+    data: { title: uniqueTitle, price: 578, description: '<UPDATED> Description', categoryId: 112, images: ['https://placehold.co/600x400']},
    });
 
    expect (updateResponse.status()).toBe(200);
@@ -80,7 +80,7 @@ test('TC03: Create and delete product by ID - should create product, save it`s I
     
      // Act — main act, what we actually checking
      const createResponse = await request.post('products', {
-    data: { title: uniqueTitle, price: 799, description: 'Created New Description', categoryId: 1, images: ['https://placehold.co/600x400'] },
+    data: { title: uniqueTitle, price: 799, description: 'Created New Description', categoryId: 112, images: ['https://placehold.co/600x400'] },
   });
 
    expect (createResponse.status()).toBe(201);
