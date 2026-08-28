@@ -37,13 +37,13 @@ export default defineConfig({
     {
       name: 'fakeapi.platzi',
       use: {  baseURL: 'https://api.escuelajs.co/api/v1/'  },
-      testDir: 'tests/fakeapiplatzi',
+      testDir: 'tests/tests-fakeapiplatzi',
     },
 
      {
       name: 'condoit',
       use: {  baseURL: 'https://conduit-api.learnwebdriverio.com/api/'  },
-      testDir: 'tests/condoit',
+      testDir: 'tests/tests-condoit',
     },
 
     /* Test against mobile viewports. */

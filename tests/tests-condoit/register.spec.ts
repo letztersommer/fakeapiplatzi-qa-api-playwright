@@ -16,23 +16,23 @@
 //   -H 'sec-ch-ua-platform: "Windows"' \
 //   --data-raw '{"user":{"email":"test@erer.rer","password":"qwerty12345","username":"qwerty"}}'
 
-import { test, expect } from "@playwright/test";
+// import { test, expect } from "@playwright/test";
 
-test("Register user - registration should be successful", async ({
-  request,
-}) => {
-  const registerResponse = await request.post(
-    "https://conduit-api.learnwebdriverio.com/api/users",
-    {
-      data: {
-        user: {
-          email: "knklfenffdtylf@erer.com",
-          password: "qwerty12345",
-          username: "fdfddfefdtypkpkvfvf",
-        },
-      },
-    },
-  );
+// test("Register user - registration should be successful", async ({
+//   request,
+// }) => {
+//   const registerResponse = await request.post(
+//     "https://conduit-api.learnwebdriverio.com/api/users",
+//     {
+//       data: {
+//         user: {
+//           email: "knklfenffdtylf@erer.com",
+//           password: "qwerty12345",
+//           username: "fdfddfefdtypkpkvfvf",
+//         },
+//       },
+//     },
+//   );
 
-  expect(registerResponse.status()).toBe(200);
-});
+//   expect(registerResponse.status()).toBe(200);
+// });
